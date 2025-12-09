@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahee Mehta | Front-End Developer</title>
+
+  <!-- Futuristic fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+  
+  <!-- Background HUD layers -->
+  <div class="bg-grid"></div>
+  <div class="bg-orbit"></div>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- NAVBAR -->
+  <header class="hud-nav" data-aos="fade-down">
+    <button id="themeToggle" class="theme-toggle">
+      <span class="toggle-icon">☾</span>
+    </button>
+
+    <div class="hud-logo">
+      <span class="logo-mark">M</span>
+      <span class="logo-text">Mahee<span class="accent">.Mehta</span></span>
+    </div>
+    <nav class="hud-links">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="hud-chip">FRONT-END WEB DEV</button>
+  </header>
+
+  <!-- HERO -->
+  <main class="hero">
+    <!-- Left: text HUD -->
+    <section class="hero-left" data-aos="fade-right">
+      <p class="hero-tag">ACCESS: <span class="tag-live">ONLINE</span></p>
+      <h1 class="hero-title">
+        <span class="hero-small">Hello, I'm</span>
+        <span class="hero-name">Mahee <span class="accent">Mehta</span></span>
+      </h1>
+      <h2 class="hero-role">Front-End Web Developer</h2>
+
+      <p class="hero-desc">
+        Creative and detail-oriented front-end developer skilled in building responsive,
+        accessible, and user-focused web applications. I love working with React, Tailwind CSS,
+        and modern UI/UX principles to craft intuitive digital experiences across domains like
+        healthcare, education, and productivity.
+      </p>
+
+      <div class="hero-actions">
+        <a href="assets/MaheeMehtaResume.pdf" download class="btn primary-btn">
+          Download Resume
+        </a>
+        <a href="#contact" class="btn ghost-btn">Let’s Collaborate</a>
+      </div>
+
+
+      <div class="hero-stats">
+        <div class="stat-chip">
+          <span class="stat-label">Primary Stack</span>
+          <span class="stat-value">HTML • CSS • JavaScript</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-label">Focus Areas</span>
+          <span class="stat-value">UI/UX • Responsive Design • Front-End</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right: hologram capsule -->
+    <section class="hero-right" data-aos="fade-left">
+      <div class="holo-orbit-sphere"></div>
+
+      <div class="holo-capsule">
+        <div class="holo-frame">
+          <div class="holo-photo-wrap">
+            <img src="assets/mahee-holo.jpg" alt="Mahee Mehta" class="holo-photo" />
+            <div class="holo-scanline"></div>
+            <div class="holo-noise"></div>
+          </div>
+
+          <div class="holo-overlay-top">
+            <span class="holo-id">ID: MM-01</span>
+            <span class="holo-status">STATUS: ACTIVE</span>
+          </div>
+
+          <div class="holo-overlay-bottom">
+            <span class="holo-role">Front-End Web Developer</span>
+            <span class="holo-location">Vadodara, Gujarat, India</span>
+          </div>
+        </div>
+
+        <div class="holo-base">
+          <span class="base-label">HOLOGRAPHIC PROFILE</span>
+          <div class="base-bar base-bar-left"></div>
+          <div class="base-bar base-bar-right"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills-section">
+    <h2 class="section-title" data-aos="fade-up">
+        Skills <span class="accent">Matrix</span>
+    </h2>
+
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="150">
+        Front-end technologies, tools, and supporting skills Mahee uses to build
+        modern, responsive web interfaces.
+    </p>
+
+    <div class="hex-grid">
+      <div class="hex skill" data-aos="zoom-in">
+        <div class="hex-content">
+          <span class="skill-icon">💻</span>
+          <span class="skill-name">HTML5</span>
+        </div>
+      </div>
+
+      <div class="hex skill" data-aos="zoom-in" data-aos-delay="100">
+        <div class="hex-content">
+          <span class="skill-icon">🎨</span>
+          <span class="skill-name">CSS3 / Flexbox / Grid</span>
+        </div>
+      </div>
+
+      <div class="hex skill" data-aos="zoom-in" data-aos-delay="200">
+        <div class="hex-content">
+          <span class="skill-icon">⚡</span>
+          <span class="skill-name">JavaScript & TypeScript</span>
+        </div>
+      </div>
+
+      <div class="hex skill" data-aos="zoom-in" data-aos-delay="300">
+        <div class="hex-content">
+          <span class="skill-icon">🧩</span>
+          <span class="skill-name">React.js</span>
+        </div>
+      </div>
+
+      <div class="hex skill" data-aos="zoom-in" data-aos-delay="400">
+        <div class="hex-content">
+          <span class="skill-icon">🌈</span>
+          <span class="skill-name">Tailwind • Bootstrap • MUI</span>
+        </div>
+      </div>
+
+      <div class="hex skill" data-aos="zoom-in" data-aos-delay="500">
+        <div class="hex-content">
+          <span class="skill-icon">🛠️</span>
+          <span class="skill-name">VS Code • npm • Canva</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects-section">
+    <h2 class="section-title center" data-aos="fade-up">
+        Featured <span class="accent">Projects</span>
+    </h2>
+
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="120">
+        Real-world projects that combine front-end engineering with clean UI, usability,
+        and practical problem-solving.
+    </p>
+
+    <div class="projects-grid">
+
+      <!-- Project: TrackLens -->
+      <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-scan"></div>
+        <div class="project-thumb">
+          <img src="assets/tracklens.png" alt="TrackLens – Vehicle Detection Website">
+          <div class="thumb-glow"></div>
+        </div>
+        <div class="project-inner">
+          <h3 class="project-title">TrackLens – Vehicle Detection Website</h3>
+          <p class="project-desc">
+            A real-time vehicle detection web app that identifies, counts, and visualizes
+            vehicles in road surveillance videos directly in the browser using COCO-SSD.
+            Built with a clean, responsive interface for video upload, detection controls,
+            and annotated result visualization.
+          </p>
+          <div class="project-tags">
+            <span>React.js</span>
+            <span>Tailwind CSS</span>
+            <span>TensorFlow.js (COCO-SSD)</span>
+            <span>React Router</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project: MediShare -->
+      <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-scan"></div>
+        <div class="project-thumb">
+          <img src="assets/medishare.png" alt="MediShare – Medicine Expiry & Availability Tracker">
+          <div class="thumb-glow"></div>
+        </div>
+        <div class="project-inner">
+          <h3 class="project-title">MediShare – Medicine Expiry & Availability Tracker</h3>
+          <p class="project-desc">
+            A platform that connects donors and NGOs to reduce medicine wastage by listing,
+            discovering, and claiming near-expiry medicines. Designed with a responsive UI,
+            search and filters, validations, and reusable components for a smooth user experience.
+          </p>
+          <div class="project-tags">
+            <span>React.js</span>
+            <span>Tailwind CSS</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="experience-section">
+    <h2 class="section-title center" data-aos="fade-up">
+      Experience <span class="accent">Timeline</span>
+    </h2>
+
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Teaching, entrepreneurship, and hands-on development shaping a strong front-end and design foundation.
+    </p>
+
+    <div class="timeline">
+
+      <!-- EXPERIENCE 1: Lecturer Intern -->
+      <div class="exp-item">
+        <div class="exp-dot" data-aos="zoom-in"></div>
+        <div class="exp-card" data-aos="fade-up" data-aos-delay="150">
+          <h3>Lecturer Intern – Computer Graphics</h3>
+          <span class="exp-date">2025 — 2025</span>
+          <p>
+            Delivered lectures and practical sessions on Computer Graphics at
+            ITM SLS Baroda University, covering raster & vector graphics and
+            transformation algorithms. Led discussions, mentored students, and
+            strengthened communication and leadership skills through academic training.
+          </p>
+        </div>
+      </div>
+
+      <!-- EXPERIENCE 2: Founder -->
+      <div class="exp-item">
+        <div class="exp-dot" data-aos="zoom-in" data-aos-delay="100"></div>
+        <div class="exp-card" data-aos="fade-up" data-aos-delay="250">
+          <h3>Founder – Mahee’s Craftscape</h3>
+          <span class="exp-date">2023 — Present</span>
+          <p>
+            Founded a creative gifting brand, designing and crafting 100+ customized products.
+            Managed end-to-end operations including orders, customer relations, pricing,
+            and delivery. Created digital catalogs and brand assets using modern visual
+            design and UI/UX principles.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <h2 class="section-title center" data-aos="fade-up">
+      Get In <span class="accent">Touch</span>
+    </h2>
+
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="120">
+      Have a project, idea, or collaboration in mind?<br>
+      Send a transmission to Mahee.
+    </p>
+
+    <div class="contact-grid">
+
+      <!-- LEFT SIDE INFO -->
+      <div class="contact-info" data-aos="fade-right">
+        <h3>Contact Details</h3>
+        <p class="contact-text">
+          I’m always open to discussing new projects, design ideas, or opportunities
+          to collaborate on meaningful digital experiences.
+        </p>
+
+        <div class="contact-details">
+          <p><strong>Email:</strong> maheemehta99@gmail.com</p>
+          <p><strong>Phone:</strong> +91 93284 23658</p>
+          <p><strong>Location:</strong> Vadodara, Gujarat, India</p>
+        </div>
+
+        <div class="contact-socials">
+          <a href="https://www.instagram.com/maheee.mehta?igsh=YTg1N3RzbHU2dTI3" target="_blank" class="social-btn">Instagram</a>
+          <a href="https://www.linkedin.com/in/mahee-mehta-4a69042a2/?trk=opento_nprofile_details" target="_blank" class="social-btn">LinkedIn</a>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE FORM -->
+      <form class="contact-form" data-aos="fade-left">
+        <div class="input-group">
+          <label>Your Name</label>
+          <input type="text" name="name" placeholder="Enter your name" required />
+        </div>
+
+        <div class="input-group">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="Your email" required />
+        </div>
+
+        <div class="input-group">
+          <label>Your Message</label>
+          <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+
+        <button class="send-btn" type="submit">
+          <span>Send Message</span>
+          <div class="btn-glow"></div>
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-section" data-aos="fade-up">
+    <div class="footer-mesh"></div>
+    <div class="footer-divider"></div>
+    <div class="footer-content">
+      <h3 class="footer-name">Mahee Mehta</h3>
+      <p class="footer-tagline">
+        Wanna create something amazing together? Reach out!
+      </p>
+
+      <p class="footer-copy">© 2025 All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="backToTop" class="back-to-top">
+    ↑
+  </button>
+
+  <!-- SCRIPTS -->
+  <script src="script.js"></script>
+
+  <!-- AOS SCRIPT -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 900,
+      easing: "ease-out",
+      once: true,
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
+  <script>
+    (function() {
+      emailjs.init("UYCakwvy4x5sJyY_-");
+    })();
+  </script>
+
+
+</body>
+</html>
